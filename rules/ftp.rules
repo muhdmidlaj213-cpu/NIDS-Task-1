@@ -1,0 +1,6 @@
+alert tcp any any -> $HOME_NET 21 (
+    msg:"FTP PASS Command Detected";
+    content:"PASS";
+    nocase;
+    sid:2000004;
+)
